@@ -1,0 +1,29 @@
+{
+    "static_analysis": {
+        "functions": [
+            "divide",
+            "hello"
+        ],
+        "classes": [],
+        "complexity": [
+            {
+                "function": "divide",
+                "complexity": 1
+            },
+            {
+                "function": "hello",
+                "complexity": 1
+            }
+        ],
+        "bugs": [
+            "Potential division operation - validate denominator"
+        ],
+        "score": 100
+    },
+    "llm_insights": {
+        "explanation": "\nExplain this Python code like GitHub Copilot:\n\n\ndef divide(a, b):\n    return a / b\n\ndef hello():\n    print(\"Hello World\")\n\n\nGive:\n- What it does\n- Edge cases\n- Complexity intuition\nOverflow Software as a C++ compiler and debugger. StackOverflow's main purpose is to provide C++ software code editors and debugging tools for all StackOverflow software packages. StackOverflow's C++ compiler and debugger is an implementation of the C++ C# compiler. It is a C++ compiler and debugger that has been used by many C++ compilers and debuggers since its introduction in 2005. StackOverflow's C++ compiler and debugger is a C++ compiler and debugger that has been used by many C++ compilers and debugging tools since its introduction in 2005. StackOverflow's C++ compiler and debugger is a C++ compiler and debugger that has been used by many C++ compilers and debugging tools since its introduction in 2005. StackOverflow's C++ compiler and debugger",
+        "code_review": "\nPerform a professional code review:\n\n\ndef divide(a, b):\n    return a / b\n\ndef hello():\n    print(\"Hello World\")\n\n\nReturn:\n- Bugs\n- Bad practices\n- Improvements\n- Readability issues\n",
+        "security_analysis": "\nAnalyze security issues in this Python code:\n\n\ndef divide(a, b):\n    return a / b\n\ndef hello():\n    print(\"Hello World\")\n\n\nFocus on:\n- Injection risks\n- Unsafe operations\n- Input validation issues\n",
+        "refactoring_suggestion": "\nRefactor this code for production quality:\n\n\ndef divide(a, b):\n    return a / b\n\ndef hello():\n    print(\"Hello World\")\n\n\nReturn improved version with:\n- cleaner structure\n- better naming\n- best practices\n"
+    }
+}
